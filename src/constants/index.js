@@ -245,7 +245,7 @@ export const education = [
   {
     title: "Undergraduate Student",
     job: "University of Engineering & Management (UEM), Kolkata",
-    date: "2023 - Present",
+    date: "2024 - Present",
     contents: [
       "Currently pursuing higher education at UEM Kolkata, focusing on computer science, coding, and software development concepts.",
       "Acquiring skills in programming languages, databases, web development libraries, and software engineering principles.",
